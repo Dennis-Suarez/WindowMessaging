@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <form id="messageForm">
+        <input type="text" id="message" name="message"  required>
+        <button  onclick="send()">Send</button>
+    </form>
+
+
+<script>
+ let messages = ["You are capable of amazing things!",
+  "Believe in yourself and all that you are.",
+  "Every day is a new opportunity.",
+  "Your potential is limitless.",
+  "Dream big and dare to fail."]
+
+  //Get tmeasge form the input
+  //saving the meage to local stoage
+  //alertTosend the mesasage
+
+  function send(){
+    // let rand = Math.floor(Math.random() * messages.length-1) 
+    // return messages[rand]
+    localStorage.setItem("posMessage", document.getElementById("message").value )
+  }
+</script>
+
+</body>
+</html>
